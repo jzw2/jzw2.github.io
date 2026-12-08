@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "John Wang"
   pronouns         : # example: "she/her"  
-  bio              : "Need to find Job"
-  location         : "Tubingen, Germany"
-  employer         : "Help Me"
+  bio              : "Instructor at THWS"
+  location         : "Würzburg, Germany"
+  employer         : "THWS"
   uri              : # URL
   email            : "johnz.wang@outlook.com" 
 

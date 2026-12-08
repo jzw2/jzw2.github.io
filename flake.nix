@@ -17,10 +17,17 @@
           buildInputs = [
             pkgs.ruby
             pkgs.jekyll
+            pkgs.rubyPackages.jekyll-feed
+            pkgs.rubyPackages.jekyll-gist
+            pkgs.rubyPackages.jekyll-paginate
             pkgs.rubyPackages.jekyll-sitemap
+            pkgs.rubyPackages.jekyll-redirect-from
+            pkgs.rubyPackages.jemoji
             pkgs.rubyPackages.minima
           ];
         };
+
+        checks.default = self.packages.${system}.default;
 
         packages.default = pkgs.stdenv.mkDerivation {
           name = "deltachat-pages";
@@ -28,7 +35,12 @@
           buildInputs = [
             pkgs.ruby
             pkgs.jekyll
+            pkgs.rubyPackages.jekyll-feed
+            pkgs.rubyPackages.jekyll-gist
+            pkgs.rubyPackages.jekyll-paginate
             pkgs.rubyPackages.jekyll-sitemap
+            pkgs.rubyPackages.jekyll-redirect-from
+            pkgs.rubyPackages.jemoji
           ];
           buildPhase = ''
             jekyll build
